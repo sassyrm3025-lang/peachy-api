@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: peachy-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: SUPABASE_URL
+        value: https://koznrmtxrnurxtyyiuol.supabase.co
+      - key: SUPABASE_KEY
+        sync: false   # ← you will paste this manually in Render dashboard

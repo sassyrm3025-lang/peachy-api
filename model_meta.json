@@ -1,0 +1,45 @@
+{
+  "features": [
+    "CycleDay",
+    "PhaseRatio",
+    "PhaseEncoded",
+    "CycleLength",
+    "PeriodLength",
+    "Age",
+    "BMI"
+  ],
+  "symptoms": [
+    "Cramps",
+    "Bloating",
+    "HeavyFlow",
+    "BackPain",
+    "Cravings",
+    "JointAche",
+    "Headache",
+    "Fatigue",
+    "Nausea",
+    "BreastTenderness",
+    "Acne",
+    "Insomnia",
+    "MoodSwings",
+    "Dizziness",
+    "LegCramps",
+    "LowerBackPain"
+  ],
+  "mood_classes": [
+    "angry",
+    "calm",
+    "emotional",
+    "happy",
+    "irritated",
+    "stressed",
+    "tired"
+  ],
+  "phase_map": {
+    "menstrual": 0,
+    "follicular": 1,
+    "ovulation": 2,
+    "luteal_early": 3,
+    "luteal_late": 4
+  }
+}
